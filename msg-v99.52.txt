@@ -1,0 +1,9 @@
+v99.52: mushaf in the King Fahd Complex (QCF V2) fonts, new surah header
+
+- Every face uses its own QCF V2 page font, so the mushaf looks like the printed Madina mushaf; the surah name uses the Complex's surah-names font.
+- Fonts load in the background from app start (last read face and its neighbours) and are cached by the service worker; each face's fitted size is saved, so it opens instantly after the first time.
+- New surah header band: symmetric arabesque with a rosette medallion on each side and a central cartouche; the name sits exactly centred inside it.
+- Display uses the V2 page boundaries (QPAGES); wird totals keep PAGES unchanged.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
