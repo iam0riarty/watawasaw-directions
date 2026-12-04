@@ -1,0 +1,9 @@
+v99.53: smoother page fold in the mushaf
+
+- No layout reads during the turn: stage size is cached, the stage rect is read once at touch start.
+- New faces render at their saved size from the first paint (no second layout at landing); fitting of new faces and font arrivals is deferred until the motion ends.
+- The back of the next leaf is prepared while idle; the words of each face sit on their own GPU layer so the moving fold edge does not repaint the Complex glyphs every frame.
+- After release the leaf continues at the finger's speed and settles smoothly (Hermite curve), shorter than before; tap turns use a gentle in-out curve.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
