@@ -1,0 +1,4 @@
+v99.56: welcome journey fixes (day opening for newcomers, smaller type with Amiri titles, larger pictures clear of titles, soft white light, resume after email code) and the new Mushaf index with large surah cards
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
