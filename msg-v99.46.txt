@@ -1,0 +1,8 @@
+v99.46: tighter mushaf word spacing, compact surah index, fast silent back swipe
+
+- Mushaf: base font 15% larger (measured over 12 faces), so the median word gap drops from half a letter to a fifth; dense lines are squeezed horizontally, short lines stretched; Madina lines and ayah positions unchanged
+- Surah index: smaller names, numbers and cards (8 surahs per screen instead of 6)
+- Swiping right to left turns fast as before and without the page sound
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH

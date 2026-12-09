@@ -1,0 +1,4 @@
+v99.55: new-member welcome journey (17 screens: what the app does, language, theme, goals, country, privacy, notifications) with clay illustrations
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH

@@ -1,0 +1,8 @@
+v99.43: page-turn sound, turn haptic, and two-page view turn fix
+
+- Real page-turn sound (Mixkit #1530, Mixkit free license) plays when a page finishes turning; silent during a tasmee call
+- Light haptic tick at turn start and end
+- Two-page view: turns now change the faces (a second setup overrode the turn), and faces drawn while zoomed out keep full line width
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH

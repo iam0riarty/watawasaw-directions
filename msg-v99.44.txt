@@ -1,0 +1,7 @@
+v99.44: circle voice room, and loose mushaf lines stretched
+
+- Voice room (046): any circle member opens it and hosts; hosts can add co-hosts or hand over; listeners ask to speak; up to 6 on stage; the hosts can show a passage that everyone opens in the mushaf; members only; never recorded (audio goes phone to phone over the tasmee TURN)
+- Mushaf: lines with few words are stretched horizontally (up to 30%) instead of opening wide gaps between words (face 93)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH

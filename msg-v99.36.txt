@@ -1,0 +1,6 @@
+v99.36: المصحف بمقاسه الكامل بعد البحث
+
+- فتح نتيجة البحث يُغلق لوحة المفاتيح أولًا، والمصحف يتبع حجم حاويته (ResizeObserver ونافذة العرض المرئية) فيعود لمقاسه حين تنزل لوحة المفاتيح؛ كان يبقى نصف صفحة على الآيفون.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH

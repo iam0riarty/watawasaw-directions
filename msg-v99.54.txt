@@ -1,0 +1,4 @@
+﻿v99.54: ayah-number mark glows instead of covering the number, warmer verse highlight
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH

@@ -1,0 +1,4 @@
+v99.49: Kufi surah header in an ornamented frame, mushaf lines no longer stretched
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH

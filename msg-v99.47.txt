@@ -1,0 +1,7 @@
+v99.47: page sound and slow finish only for the fold
+
+- Swiping between the two faces of an open spread (no fold) is fast and silent in both directions
+- Only the fold (turning the leaf) keeps the slow finish and the page sound, in both directions
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH

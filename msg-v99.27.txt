@@ -1,0 +1,7 @@
+v99.27: الطيّ لا يُقص على iOS، والتفسير بالإنجليزية
+
+- المسرح يقصّ يمينًا وشمالًا بـclip-path بدل overflow-x: clip، فتخرج الورقة فوق الوجه وتحته على iOS.
+- في الواجهة الإنجليزية: المختصر في التفسير بالإنجليزية (english_mokhtasar من QuranEnc)، واسم السورة بالإنجليزية، وسهم الرجوع يسارًا.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH

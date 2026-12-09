@@ -1,0 +1,9 @@
+v99.45: recitation turns and reading room, invites, add-to-call, new room design
+
+- Room type follows the circle (047): hifz circles get a recitation room (members ask for a turn with their ayat, the host approves, Next opens the next reciter's mic and closes the rest; listeners see the ayat, the reciter does not); wird circles get a reading room (the mushaf opens for everyone, the host gives and takes mics, mute everyone); other circles keep the talk room
+- Invite a member: they get a push notification (notify v16, kind vroom) and an in-app card to join
+- Add in a tasmee call turns it into a recitation room with the call's recitation as the first turn
+- Room redesign: one type scale and two button sizes, square avatars, thin gold ring and sound wave for the speaker
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH

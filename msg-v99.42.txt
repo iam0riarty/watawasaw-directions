@@ -1,0 +1,9 @@
+v99.42: two-page mushaf view, slow page-turn finish, and reciter-only call screen
+
+- Mushaf: after the finger lifts, the page finishes its turn slowly whatever the swipe speed
+- Double tap opens both faces side by side; swipe turns the spread, tap a face opens it alone
+- Tasmee call: ayat and mushaf for the listener only; outside the recited ayat is dimmed
+- Call audio: ring-tone context suspended before connecting; remote audio element primed from the tap
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
