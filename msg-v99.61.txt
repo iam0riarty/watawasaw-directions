@@ -1,0 +1,6 @@
+v99.61: لمسة الآية المعلَّمة ترفع علامتها أيًّا كان مصدرها
+
+- علامة الختمة أو الورد كانت لا تُرفع من تبويب المصحف: اللمسة كانت تضع فوقها علامة ثانية. الآن اللمسة (وزر العلامة في لوحة الآية) ترفع كل علامة على الآية
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
