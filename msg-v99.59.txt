@@ -1,0 +1,7 @@
+v99.59: المحادثة بلا سطور النظام وأيقونة شجرة بأغصان وورق
+
+- «المحادثة» لكلام الأعضاء وحده: سطور «أتمّ يومه» و«انضم» وما شابهها لا تُعرض
+- أيقونة الشجرة في شريط الحلقة: جذع وأغصان رفيعة وورق خفيف
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
