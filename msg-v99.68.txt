@@ -1,0 +1,6 @@
+v99.68: سطر وصف حلقة العائلة
+
+- «حلقة العائلة: يدخلها أفراد العائلة من الرجال والنساء بدعوتك أنت فقط، وتكون حلقة خاصة».
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
