@@ -1,0 +1,8 @@
+v99.73: علامة الورد العام بوجه شفاف وثلث سفلي للشهر، وأيقونات التزكية من Lucide
+
+- علامة الورد العام: خلفية شفافة، ثلثان فوق للكتاب واليوم، وثلث تحت أغمق فيه الشهر
+- أيقونات محاور التزكية من Lucide
+- علامة تيليجرام الرسمية تعود في ركن الحُفّاظ
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
