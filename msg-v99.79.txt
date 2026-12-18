@@ -1,0 +1,7 @@
+v99.79: زر «ماذا أنوي؟» زجاجي شفاف فعلًا
+
+- زجاج أخفّ يظهر ما وراءه، والمجسّم أصغر قليلًا داخله
+- ملفّا صورة الزر باسم جديد حتى لا تبقى النسخة القديمة المحفوظة على الأجهزة
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
