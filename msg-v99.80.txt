@@ -1,0 +1,6 @@
+v99.80: إصلاح صورة «صلة الرحم» الليلية
+
+- الصورة كانت تظهر في ربع الإطار والباقي أسود؛ حُوّلت بمقاسها ونُشرت باسم ملف جديد
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
