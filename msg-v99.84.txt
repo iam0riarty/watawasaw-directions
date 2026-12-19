@@ -1,0 +1,7 @@
+﻿v99.84: زر «ماذا أنوي؟» يبهت أثناء التمرير نزولًا وصعودًا
+
+- الزر العائم يبهت طول ما الصفحة تتحرك في الاتجاهين، ويرجع واضحًا بعد نصف ثانية من الوقوف، ويبقى قابلًا للضغط
+- (الخادم: notify 20 بإشعار «وردٌ عامٌّ جديد»، والترحيل 062)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
