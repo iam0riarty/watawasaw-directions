@@ -1,0 +1,7 @@
+v99.85: زر «ماذا أنوي؟» شفاف أثناء التمرير وزجاجي عند الوقوف بلا وضع وسط
+
+- يعود زجاجيًا دفعة واحدة عند الوقوف (سفاري يُسقط الزجاج أثناء التدرّج)
+- الرسمة جالسة على حافة الدائرة السفلى
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
