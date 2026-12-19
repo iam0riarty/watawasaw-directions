@@ -1,0 +1,9 @@
+v99.86: list images load lazily (avatars, circle photos, requests, majlis, tarteel mark)
+
+Performance pass from the owner-approved plan: list images get loading=lazy and
+decoding=async so off-screen avatars no longer compete with the first paint.
+Server side in the same pass: migrations 063 (RLS initplan) and 064 (FK indexes),
+notify 21 (one subscription query per fan-out, parallel sends).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
