@@ -1,0 +1,4 @@
+v99.91: قائمة الآية في المصحف: مشاركة الآية صورةً على منظرٍ طبيعي بحسب وقت اليوم (public/art/share من Pexels)، ونسخ، و«علامة» بألوان الحفظ، و«فاصل» بختمتي وختمات الحلقات، و«تكرار» بعدد، و«تلاوة» بإعدادات تلاوة: القارئ والمقطع من آيةٍ إلى آية وتكرار الآية والمقطع والسرعة والمتابعة
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
