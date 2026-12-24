@@ -1,0 +1,6 @@
+v99.99: أحجام القلم وتقريب الوجه، وخط الرحلة الترحيبية
+
+أربعة أحجام للقلم، وإصبعان يقرّبان الوجه في وضع الكتابة فيدقّ الخط، وعناوين الرحلة الترحيبية بخط الجهاز كالجولة التعريفية.
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
