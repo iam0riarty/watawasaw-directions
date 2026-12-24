@@ -1,0 +1,6 @@
+v101: تربيط المتشابهات للمصحف كله، وإصلاح تلاوة أحمد كاسب
+
+لكل موضعٍ متشابه تربيطه: ٣٥٨٣ آية. وتلاوة الشيخ أحمد كاسب تُجلب آيةً آية فتبدأ وتنتهي في مكانها، مع تصحيح تسعة حدود.
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
