@@ -1,0 +1,6 @@
+v99.96: الكتابة على المصحف بالقلم وملاحظة لكل آية
+
+تلوين الكلمات وخط القلم وملاحظة الآية، محفوظة على الحساب (065) وتعمل بلا شبكة، والمصحف يملأ شاشة الآيباد.
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
