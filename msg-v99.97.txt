@@ -1,0 +1,6 @@
+v99.97: جولة المصحف التعريفية و«ما الجديد في المصحف؟»
+
+جولة في الفهرس تكمل داخل المصحف، ودليل المميزات من علامة الاستفهام ومن الإعدادات، والترس ظاهر داخل المصحف، وإصلاح تداخل زر القلم.
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
