@@ -1,0 +1,6 @@
+v99.98: نسخة الآيباد
+
+التطبيق يملأ شاشة الآيباد بالطول وبالعرض، والعرض الزائد أعمدة؛ والهاتف واللابتوب كما هما.
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
