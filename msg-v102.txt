@@ -1,0 +1,6 @@
+v102: صور جديدة لمشاركة الآية واختيارها، وألوان إطار السورة
+
+ست صور طبيعة بمقاس القصة الكامل، يختار المشارك منها وصورة وقته هي الأولى. وإطار اسم السورة بأربعة ألوان من إعدادات المصحف.
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
