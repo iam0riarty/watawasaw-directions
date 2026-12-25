@@ -1,0 +1,6 @@
+v106: انتقال أنعم بين الصفحات الرئيسية
+
+الصفحة القديمة تبهت سريعًا ثم تظهر الجديدة صاعدةً، بدل الاختفاء المفاجئ والدخول من الجنب.
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
