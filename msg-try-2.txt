@@ -1,0 +1,6 @@
+try-2: النسخة التجريبية، الدفعة الثانية (اسم واحد لكل شيء)
+
+التطبيق الحي في app/ لم يتغيّر.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
