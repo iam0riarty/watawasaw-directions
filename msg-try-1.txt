@@ -1,0 +1,6 @@
+try-1: نسخة تجريبية في try/ فيها الدفعة الأولى من خطة التبسيط
+
+التطبيق الحي في app/ لم يتغيّر. النسخة التجريبية لها اسم كاش خاص بها.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
