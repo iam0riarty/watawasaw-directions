@@ -1,0 +1,16 @@
+try-8: النسخة التجريبية، الدفعة الثامنة (ركن الحُفّاظ والتسميع)
+
+Trial copy only, under try/. The live app under app/ is unchanged.
+Release 8 was brought forward before release 7 at the owner's request.
+
+- Corner entrance: one screen «كم تحفظ من القرآن؟» answered on thirty juz
+  tiles with three states (owner feedback, 2026-12-28)
+- «سمّع لصاحبك»: each friend has call and record, the gold one follows the
+  friend's state; a small sheet offers a recording after a call that did not
+  connect (owner feedback, 2026-12-28)
+- Corner page: today's wird card first, then the ring, then the tools
+- «ابدأ ورد اليوم» opens the Mushaf on the wird's verses with a next-part pill
+- A pending test result is answered on the card itself
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
