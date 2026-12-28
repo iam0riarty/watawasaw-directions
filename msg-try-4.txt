@@ -1,0 +1,6 @@
+try-4: النسخة التجريبية، الدفعة الرابعة («ملفي» والإعدادات والمساعدة)
+
+التطبيق الحي في app/ لم يتغيّر. صفحتا الخصوصية والشروط في try/ مسودتان معلَّمتان.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
