@@ -1,0 +1,13 @@
+try-6: النسخة التجريبية، الدفعة السادسة (داخل الحلقة) والورد العام في مكانه الأول
+
+Trial copy only, under try/. The live app under app/ is unchanged.
+
+- Circle page: one gold button on the tree; khatma log opens as a short confirmation
+- Khatma card reordered; hifz circle button opens the wird
+- A row under the tree shows who finished today
+- Continuous circles show one clock
+- The global wird card keeps its first place on the home page, running or ended,
+  and also shows at the top of Discover (owner feedback, 2026-12-28)
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
