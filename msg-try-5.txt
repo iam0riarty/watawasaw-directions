@@ -1,0 +1,17 @@
+try-5: النسخة التجريبية، الدفعة الخامسة (الطريق إلى أول حلقة)
+
+Trial copy only, under try/. The live app under app/ is unchanged.
+
+- Welcome journey is five screens; language is a small pill on the first one
+- A friend's invite link opens on a welcome card before sign-up
+- Last screen is "where do you start?" with four direct doors
+- The six explanation cards moved to Help
+- Shorter "new circle" sheet: purpose, who it is for, other options in one row
+- "Your circle is ready" step with invite, copy link and the invite code
+- Optional birth date row in Settings
+
+Built hidden, waiting for a server change: circle name on the invite card
+before sign-up.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
