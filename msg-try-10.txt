@@ -1,0 +1,8 @@
+try-10: النسخة التجريبية، الدفعة السابعة (تبسيط المصحف والمصحف بلا إنترنت) وإصلاح كارت «أضف وتواصوا إلى شاشتك»
+
+النسخة التجريبية وحدها (try/)، والتطبيق الحي (app/) لم يُلمس.
+المصدر المحلي: app-try عند a15b2f4 (916a865 ثم df4d6ec ثم a15b2f4).
+الاختبارات: 817، ناجح 816، فاشل 0، متخطّى 1.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
