@@ -1,0 +1,8 @@
+try-12: النسخة التجريبية، شاشة القفل تسأل قبل الخروج، والخروج بلا إنترنت فوري، وشارة القفل زجاجية
+
+النسخة التجريبية وحدها (try/)، والتطبيق الحي (app/) لم يُلمس.
+المصدر المحلي: app-try (c6f7746 ثم 954a059 ثم c5c5df5 ثم تعديل الشارة).
+الاختبارات: 841، ناجح 840، فاشل 0، متخطّى 1.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
