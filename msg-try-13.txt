@@ -1,0 +1,9 @@
+try-13: owner feedback on the trial
+
+Week card above the circles, global wird under the invite-code line in
+Explore, downloads for two more reciters, an example under each Mushaf
+guide point, the tour box appears once at its final place, a shorter
+reader bar with smaller icons, and a quick side index in the reader.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
