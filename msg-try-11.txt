@@ -1,0 +1,8 @@
+try-11: النسخة التجريبية، الخروج لا يرفع قفل البصمة إلا بعد زوال الحساب من الجهاز
+
+النسخة التجريبية وحدها (try/)، والتطبيق الحي (app/) لم يُلمس.
+المصدر المحلي: app-try عند e2d2739.
+الاختبارات: 825، ناجح 824، فاشل 0، متخطّى 1.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
