@@ -1,0 +1,4 @@
+try-15: the six explanation cards are back inside the first-time welcome journey
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
