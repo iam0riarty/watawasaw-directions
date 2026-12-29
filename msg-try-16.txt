@@ -1,0 +1,7 @@
+try-16: الدخلة بلا وقفة والكلمة أكبر، وافتتاحية قصيرة لكل فتح
+
+- الفيلم (أول فتح اليوم): الكلمة تكبر ٦٠٪ والتطبيق يفتح والمقطع ما يزال يجري
+- كل فتح بعده: الماشي يمشي و«وتواصوا» تنبض في الثلث الأسفل ثم تلاشٍ هادئ
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH

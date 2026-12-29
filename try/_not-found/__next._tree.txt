@@ -1,9 +1,9 @@
 :HL["/watawasaw-directions/try/_next/static/chunks/1kt29715cgkm-.css","style"]
 :HL["/watawasaw-directions/try/_next/static/chunks/1y-cr0so_me60.css","style"]
 :HL["/watawasaw-directions/try/_next/static/chunks/304w_-bh5e7c-.css","style"]
-:HL["/watawasaw-directions/try/_next/static/chunks/0tywfls4v5wel.css","style"]
+:HL["/watawasaw-directions/try/_next/static/chunks/3unj16372igq4.css","style"]
 :HL["/watawasaw-directions/try/_next/static/chunks/0d7x4tvwotajh.css","style"]
 :HL["/watawasaw-directions/try/_next/static/chunks/37ff8fauwi-62.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"KTPq-bLFqpHSaC3xrqhNU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Vg2bGbQvNHpVBpzyAx2Sx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
