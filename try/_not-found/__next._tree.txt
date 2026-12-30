@@ -6,4 +6,4 @@
 :HL["/watawasaw-directions/try/_next/static/chunks/1g267m1k7r5-2.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"iNu8a-1S7VZDt40_3kyz_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"EwzWMxAvh9rZe80JXH_-h","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
