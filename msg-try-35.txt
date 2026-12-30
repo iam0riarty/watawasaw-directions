@@ -1,0 +1,4 @@
+try-35: الخصوصية والشروط بشكل التطبيق، وأيقونة التطبيق مع ثيم الجهاز
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH

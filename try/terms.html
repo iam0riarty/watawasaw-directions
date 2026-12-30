@@ -4,23 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>شروط الاستخدام — وتواصوا · Terms of Use — Watawasaw</title>
+<script>try{var m=localStorage.getItem('ww-theme');if(m==='light'||m==='dark')document.documentElement.setAttribute('data-theme',m);}catch(e){}</script>
 <style>
-  :root { color-scheme: dark; }
-  body { margin: 0; padding: 24px 20px 48px; background: #0f1f2e; color: #e6f2ee; font: 16px/1.8 system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; }
+  :root { color-scheme: light; --bg-top: #E9E5EF; --bg-bot: #DCE2EC; --ink: #1F2230; --ink2: #454A5E; --mute: #7A7F93; --line: rgba(30,34,60,.10); --accent: #A8640F; --card: rgba(255,255,255,.62); --edge: rgba(255,255,255,.9); --shadow: 0 10px 28px rgba(40,46,80,.10); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --bg-top: #1B2535; --bg-bot: #0D1017; --ink: #EEF1F7; --ink2: #C9CFDC; --mute: #99A2B4; --line: rgba(255,255,255,.09); --accent: #F0CE83; --card: rgba(255,255,255,.06); --edge: rgba(255,255,255,.13); --shadow: 0 16px 38px rgba(0,0,0,.42); } }
+  :root[data-theme="dark"] { color-scheme: dark; --bg-top: #1B2535; --bg-bot: #0D1017; --ink: #EEF1F7; --ink2: #C9CFDC; --mute: #99A2B4; --line: rgba(255,255,255,.09); --accent: #F0CE83; --card: rgba(255,255,255,.06); --edge: rgba(255,255,255,.13); --shadow: 0 16px 38px rgba(0,0,0,.42); }
+  * { box-sizing: border-box; }
+  html { background: var(--bg-bot); }
+  body { margin: 0; min-height: 100vh; padding: calc(20px + env(safe-area-inset-top)) 16px calc(48px + env(safe-area-inset-bottom)); color: var(--ink); background: linear-gradient(180deg, var(--bg-top), var(--bg-bot) 88%) fixed;
+    font: 15px/1.9 -apple-system, BlinkMacSystemFont, "SF Arabic", "SF Pro Text", "Segoe UI", Roboto, "Noto Sans Arabic", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
   main { max-width: 640px; margin: 0 auto; }
-  h1 { font-size: 1.5em; margin: 0 0 .2em; color: #bff0df; }
-  h2 { font-size: 1.1em; margin: 1.6em 0 .4em; color: #bff0df; }
-  p, li { color: #d3e5df; }
-  ul { padding-inline-start: 1.2em; }
-  .en { direction: ltr; text-align: left; border-top: 1px solid #2b4a52; margin-top: 2.5em; padding-top: 1.5em; }
-  small { color: #8fb3aa; }
-  a { color: #bff0df; }
-  .back { display: inline-block; margin-bottom: 18px; }
+  section { padding: 18px 18px 20px; border-radius: 24px; background: var(--card); box-shadow: inset 0 0 0 1px var(--edge), var(--shadow); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+  h1 { font-size: 22px; line-height: 1.5; font-weight: 700; margin: 0 0 2px; color: var(--ink); }
+  h2 { font-size: 16px; font-weight: 700; margin: 26px 0 6px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--accent); }
+  p, li { color: var(--ink2); margin: 8px 0; }
+  li b, p b { color: var(--ink); font-weight: 600; }
+  ul { padding-inline-start: 1.2em; margin: 6px 0; }
+  .en { direction: ltr; text-align: left; margin-top: 16px; }
+  small { color: var(--mute); font-size: 13px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  .back { display: inline-flex; align-items: center; height: 36px; padding: 0 14px; margin-bottom: 14px; border-radius: 18px; font-size: 14px; font-weight: 600; text-decoration: none; color: var(--ink); background: var(--card); box-shadow: inset 0 0 0 1px var(--edge); }
+  .draft { margin: 0 0 14px; padding: 10px 14px; border-radius: 16px; font-size: 13.5px; font-weight: 600; line-height: 1.7; color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 28%, transparent); }
 </style>
 </head>
 <body>
 <main>
-<p style="border:1px solid currentColor;border-radius:10px;padding:10px 12px;font-weight:700">مسودة للمراجعة في النسخة التجريبية، لم تُعتمد بعد. · Draft for review on the trial copy, not approved yet.</p>
+<p class="draft">مسودة للمراجعة في النسخة التجريبية، لم تُعتمد بعد. · Draft for review on the trial copy, not approved yet.</p>
 <section lang="ar">
 <a class="back" href="./">العودة إلى وتواصوا</a>
 <h1>شروط الاستخدام — وتواصوا</h1>
