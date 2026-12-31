@@ -1,0 +1,4 @@
+try-48: glass rule mark, single-work circles too
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
