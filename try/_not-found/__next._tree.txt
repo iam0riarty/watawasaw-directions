@@ -3,7 +3,7 @@
 :HL["/watawasaw-directions/try/_next/static/chunks/2drufgb16s_gr.css","style"]
 :HL["/watawasaw-directions/try/_next/static/chunks/0l2pnvz74cyfp.css","style"]
 :HL["/watawasaw-directions/try/_next/static/chunks/0n-depsrm_7ev.css","style"]
-:HL["/watawasaw-directions/try/_next/static/chunks/19-0327u_6nxu.css","style"]
+:HL["/watawasaw-directions/try/_next/static/chunks/2cs6jjzolpv-1.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"C0_Bf3NhThIPIbcyLMbiA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"XiiM6qyUW4ThBEBg2tGG2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
