@@ -1,0 +1,4 @@
+try-59: bot card says it only reminds, logging stays in the app
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
