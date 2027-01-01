@@ -1,0 +1,4 @@
+try-61: usernames (wait for the server), a notice when a circle name is already used, and the leader shown on look-alike circles
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
