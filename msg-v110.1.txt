@@ -1,0 +1,4 @@
+v110.1: رابط يفتح المصحف على آيات الورد
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
