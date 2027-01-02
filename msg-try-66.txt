@@ -1,0 +1,4 @@
+try-66: hide ayat in the mushaf, self test tile, prices per country
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CKYwrZ32N12F1eZp7xAzFH
